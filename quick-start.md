@@ -1,4 +1,4 @@
-[返回父文档](./Home.md)
+[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki)
 
 # 快速开始介绍
 

@@ -1,4 +1,4 @@
-[返回父文档](./Home.md)
+[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki)
 
 - [CallKit 介绍](#callkit-介绍)
   - [初始化](#初始化)
