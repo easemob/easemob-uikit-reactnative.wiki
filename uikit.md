@@ -106,7 +106,33 @@ export function App() {
 业务组件是基础组件组成的，主要包括会话列表组件、联系人列表组件、群组列表组件、群成员列表组件、群成员列表组件、好友申请通知列表组件、聊天页面组件、群详情组件、联系人详情组件等。
 其中联系人列表组件为复用组件，支持创建群组、创建新会话、邀请多人音视频等操作。聊天页面组件也是复用组件，支持普通聊天模式、话题模式、搜索模式。
 
-详见 `example/src/demo/screens/ConversationDetailScreen.tsx` 示例[源码](../../../example/src/demo/screens/ConversationDetailScreen.tsx)。
+示例源码详见 `example/src/demo/screens/ConversationDetailScreen.tsx` 示例[源码](../../../example/src/demo/screens/ConversationDetailScreen.tsx)。
+
+核心组件介绍如下：
+
+| 组件集合名称 | 描述                                                                                                                 |
+| ------------ | -------------------------------------------------------------------------------------------------------------------- |
+| Container    | 入口组件，在应用程序入口使用，设置全局配置和初始化 UI 组件库。                                                       |
+| Theme        | 主题组件，由 `Palette` 和 `Theme` 组成，可以配置 UI 组件的颜色和样式。                                               |
+| i18n         | 国际化组件，默认提供中英文 UI 组件的国际化内容，支持更改内容和自定义目标语言。                                       |
+| biz          | 页面级业务组件集合。包括`ConversationList`,`ContactList`,`GroupList`, `GroupParticipantList`和`ConversationDetail`等 |
+| chat         | 消息服务组件。所有关于消息的非页面处理都在这里。                                                                     |
+| config       | 配置服务组件。全局配置设置都在这里。                                                                                 |
+| dispatch     | 事件分发组件。可以进行组件之间通信。                                                                                 |
+| error        | 对错对象。`uikit`里面的错误错误对象都在这里定义。                                                                    |
+| hook         | 自定义的钩子组件。为其它组件服务。                                                                                   |
+
+| 页面级组件名称       | 描述                                                                                                                 |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| ConversationList     | 会话列表组件，提供显示和管理会话列表。                                                                               |
+| ContactList          | 联系人列表组件，提供显示和管理联系人列表。在联系人列表、新会话、创建群组、添加群成员、分享名片、转发消息页面中复用。 |
+| ConversationDetail   | 消息页面组件，可以收发消息、加载历史消息，支持单群聊。在聊天、搜索、话题、创建话题页面中复用。                       |
+| GroupList            | 群组列表组件，提供显示和管理群组列表。                                                                               |
+| GroupParticipantList | 群成员列表组件，提供显示和管理群成员列表。在添加成员、删除成员、修改群拥有者、多人音视频中复用。                     |
+| NewRequests          | 新通知列表组件，接收和处理好友请求处理。                                                                             |
+| CreateGroup          | 创建群组组件。                                                                                                       |
+| ContactInfo          | 联系人详情组件。                                                                                                     |
+| GroupInfo            | 群组详情组件。                                                                                                       |
 
 ### 会话列表（ConversationList）
 
