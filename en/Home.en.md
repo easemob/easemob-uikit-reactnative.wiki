@@ -77,8 +77,8 @@
 
 在 `examples` 文件夹下，主要包括 `callkit` 和 `uikit` 的示例项目。
 
-`callkit-example`: 主要演示 `callkit` SDK 的使用。
-`uikit-example`: 主要演示 `uikit` SDK 的使用。
+`callkit-example`: 主要演示 `callkit` 的使用。
+`uikit-example`: 主要演示 `uikit` 的使用。
 
 [callkit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/callkit-example.en)  
 [uikit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/uikit-example.en)
