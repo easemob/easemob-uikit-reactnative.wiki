@@ -1,4 +1,4 @@
-[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki)
+[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki/Home.cn)
 
 - [UIKit 介绍](#uikit-介绍)
   - [初始化](#初始化)

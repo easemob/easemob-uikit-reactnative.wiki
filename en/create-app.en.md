@@ -1,4 +1,4 @@
-[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki)
+[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki/Home.en)
 
 # 创建项目介绍
 

@@ -1,4 +1,4 @@
-[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki)
+[返回父文档](https://github.com/easemob/easemob-uikit-reactnative/wiki/Home.en)
 
 - [CallKit 介绍](#callkit-介绍)
   - [初始化](#初始化)
