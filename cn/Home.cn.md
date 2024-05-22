@@ -70,8 +70,8 @@
 - `react-native-chat-callkit`: 主要方便用户集成音视频通话功能。
 - `react-native-chat-uikit`: 主要方便用户集成 `react-native-chat-sdk` 功能。 如果感兴趣可以在参考引用部分点击对应链接查看。
 
-[callkit sdk 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/callkit)  
-[uikit sdk 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/uikit)
+[callkit sdk 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/callkit.cn)  
+[uikit sdk 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/uikit.cn)
 
 ## 示例介绍
 
@@ -80,41 +80,41 @@
 `callkit-example`: 主要演示 `callkit` SDK 的使用。
 `uikit-example`: 主要演示 `uikit` SDK 的使用。
 
-[callkit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/callkit-example)  
-[uikit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/uikit-example)
+[callkit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/callkit-example.cn)  
+[uikit-example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/uikit-example.cn)
 
 在 `example` 下是较为完整的演示项目。
 
-[example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/example)
+[example 说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/example.cn)
 
 ## 仓库构建说明
 
-[仓库构建说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/repo-builder)
+[仓库构建说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/repo-builder.cn)
 
 ## 创建项目说明
 
-[创建项目说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/create-app)
+[创建项目说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/create-app.cn)
 
 ## 现有项目集成说明
 
-[现有项目集成说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/existed-app)
+[现有项目集成说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/existed-app.cn)
 
 ## 路由说明
 
-[路由功能说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/route-app)
+[路由功能说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/route-app.cn)
 
 ## 非本仓库内容
 
-[快速开始说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/quick-start)  
-[国内外版本区别](https://github.com/easemob/easemob-uikit-reactnative/wiki/diff-repo)  
-[fcm 推送介绍入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/fcm-app)  
-[本地 npm 包](https://github.com/easemob/easemob-uikit-reactnative/wiki/npm-package)  
-[补丁 npm 包](https://github.com/easemob/easemob-uikit-reactnative/wiki/patch-package)
+[快速开始说明入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/quick-start.cn)  
+[国内外版本区别](https://github.com/easemob/easemob-uikit-reactnative/wiki/diff-repo.cn)  
+[fcm 推送介绍入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/fcm-app.cn)  
+[本地 npm 包](https://github.com/easemob/easemob-uikit-reactnative/wiki/npm-package.cn)  
+[补丁 npm 包](https://github.com/easemob/easemob-uikit-reactnative/wiki/patch-package.cn)
 
 ## 常见问题
 
-[常见问题文档入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/qa)
+[常见问题文档入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/qa.cn)
 
 ## 参考引用
 
-[参考引用文档入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/ref)
+[参考引用文档入口](https://github.com/easemob/easemob-uikit-reactnative/wiki/ref.cn)
