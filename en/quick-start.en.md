@@ -245,10 +245,10 @@ const peerId = 'du005'; // 对方ID。
 ![chat screen](../res/chat-screen.png) -->
 
 欢迎页面，点击登录按钮可以登录。
-<img src="../res/login_screen.png" alt="description" width="20%">
+<img src="https://github.com/easemob/easemob-uikit-reactnative/wiki/res/login_screen.png" alt="description" width="20%">
 
 聊天页面，点击发送按钮可以发送消息。
-<img src="../res/chat-screen.png" alt="description" width="20%">
+<img src="https://github.com/easemob/easemob-uikit-reactnative/wiki/res/chat-screen.png" alt="description" width="20%">
 
 ## 额外说明
 
