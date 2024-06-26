@@ -104,10 +104,11 @@ import {
   useChatContext,
 } from 'react-native-chat-uikit';
 
-const appKey = 'easemob#easeim';
-const userId = 'du004';
-const userPs = '1';
-const peerId = 'du005';
+const appKey = '<your app key>';
+const userId = '<current login id>';
+const userPs = '<current login password>';
+const usePs = true // or false;
+const peerId = '<chat peer id>';
 
 function SendMessage() {
   const [page, setPage] = React.useState(0);
@@ -147,7 +148,7 @@ function SendMessage() {
             im.login({
               userId: id,
               userToken: ps,
-              usePassword: true,
+              usePassword: usePs,
               result: (res) => {
                 console.log('login result', res);
                 console.log('test:zuoyu:error', res);
