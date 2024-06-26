@@ -10,7 +10,9 @@
 
 ### 1. 创建项目
 
-[参考相关章节](./create-app.md)
+[参考 创建项目说明 章节](https://github.com/easemob/easemob-uikit-reactnative/wiki/create-app.en)
+
+**注意** 如果使用expo创建项目，需要创建 `native` 相关文件。详见它的常见问题。
 
 ### 2. 初始化项目
 
@@ -106,15 +108,15 @@ import {
 
 const appKey = '<your app key>';
 const userId = '<current login id>';
-const userPs = '<current login password>';
-const usePs = true // or false;
+const userPassword = '<current login password or token>';
+const usePassword = true // or false;
 const peerId = '<chat peer id>';
 
 function SendMessage() {
   const [page, setPage] = React.useState(0);
   const [appkey, setAppkey] = React.useState(appKey);
   const [id, setId] = React.useState(userId);
-  const [ps, setPs] = React.useState(userPs);
+  const [ps, setPs] = React.useState(userPassword);
   const [peer, setPeer] = React.useState(peerId);
   const im = useChatContext();
 
@@ -148,7 +150,7 @@ function SendMessage() {
             im.login({
               userId: id,
               userToken: ps,
-              usePassword: usePs,
+              usePassword: usePassword,
               result: (res) => {
                 console.log('login result', res);
                 console.log('test:zuoyu:error', res);
@@ -231,10 +233,11 @@ export default App;
 在运行之前，编写好预置的必要参数；
 
 ```tsx
-const appKey = 'easemob#easeim';
-const userId = 'du004'; // 当前用户ID。
-const userPs = '1'; // 当前用户密码。
-const peerId = 'du005'; // 对方ID。
+const appKey = '<your app key>';
+const userId = '<current login id>';
+const userPassword = '<current login password or token>';
+const usePassword = true // or false;
+const peerId = '<chat peer id>';
 ```
 
 **如果修改了 appKey，则需要重启应用才会生效。**
