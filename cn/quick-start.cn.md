@@ -6,8 +6,6 @@
 
 创建应用，配置项目，填写必要 UIKit 代码，实现消息发送。
 
-[截图](todo:待完成)
-
 ## 步骤
 
 ### 1. 创建项目
@@ -27,11 +25,9 @@ yarn add @react-native-async-storage/async-storage@^1.17.11 \
 date-fns@^2.30.0 \
 pinyin-pro@^3.18.3 \
 pure-uuid@^1.6.3 \
-react@18.2.0 \
-react-native@0.73.2 \
 react-native-agora@^4.2.6 \
-react-native-chat-uikit@2.1.0 \
-react-native-chat-sdk@1.3.1 \
+react-native-chat-uikit@2.2.1 \
+react-native-chat-sdk@1.5.1 \
 react-native-audio-recorder-player@^3.5.3 \
 @easemob/react-native-create-thumbnail@^1.6.6 \
 react-native-device-info@^10.6.0 \
@@ -242,7 +238,20 @@ const peerId = 'du005'; // 对方ID。
 
 **如果修改了 appKey，则需要重启应用才会生效。**
 
-运行之后，点击登录按钮进入聊天页面，输入文本内容，点击发送按钮，发送消息给对方。
+运行之后，点击`登录`按钮进入聊天页面，输入文本内容，点击`发送`按钮，发送消息给对方。
+
+<!-- ![login screen](../res/login_screen.png)
+![chat screen](../res/chat-screen.png) -->
+
+欢迎页面，点击登录按钮可以登录。
+<img src="../res/login_screen.png" alt="description" width="20%">
+
+聊天页面，点击发送按钮可以发送消息。
+<img src="../res/chat-screen.png" alt="description" width="20%">
+
+## 额外说明
+
+如果遇到其它问题，可以参考 [Q&A](https://github.com/easemob/easemob-uikit-reactnative/wiki/qa.cn)
 
 ## 完整源码地址
 
