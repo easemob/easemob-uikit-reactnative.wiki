@@ -12,7 +12,7 @@
 
 [参考 创建项目说明 章节](https://github.com/easemob/easemob-uikit-reactnative/wiki/create-app.cn)
 
-**注意** 如果使用`expo`创建项目，需要创建 `native` 相关文件。详见它的常见问题。
+**注意** 如果使用`expo`创建项目，需要创建 `native` 相关文件。详见创建项目说明的常见问题。
 
 ### 2. 初始化项目
 
